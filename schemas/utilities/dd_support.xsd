@@ -7185,7 +7185,7 @@
 			</xs:element>
 			<xs:element name="expansion" type="distributions_d_ggd_expansion" maxOccurs="unbounded">
 				<xs:annotation>
-					<xs:documentation>Distribution function expanded into a vector of successive approximations. The first element in the vector (expansion(1)) is the zeroth order distribution function, while the K:th element in the vector (expansion(K)) is the K:th correction, such that the total distribution function is a sum over all elements in the expansion vector.</xs:documentation>
+					<xs:documentation>Distribution function expanded into a vector of successive approximations. The first element in the vector is the zeroth order distribution function, while the (K+1)-th element in the vector is the K-th order correction, such that the total distribution function is a sum over all elements in the expansion vector.</xs:documentation>
 					<xs:appinfo>
 						<coordinate1>1...N</coordinate1>
 						<units>m^-6.s^3</units>
@@ -7194,7 +7194,7 @@
 			</xs:element>
 			<xs:element name="expansion_fd3v" type="distributions_d_ggd_expansion" maxOccurs="unbounded">
 				<xs:annotation>
-					<xs:documentation>Distribution function multiplied by the volume of the local velocity cell d3v, expanded into a vector of successive approximations. The first element in the vector (expansion(1)) is the zeroth order distribution function, while the K:th element in the vector (expansion(K)) is the K:th correction, such that the total distribution function is a sum over all elements in the expansion vector.</xs:documentation>
+					<xs:documentation>Distribution function multiplied by the volume of the local velocity cell d3v, expanded into a vector of successive approximations. The first element in the vector is the zeroth order distribution function, while the (K+1)-th element in the vector is the K-th order correction, such that the total distribution function is a sum over all elements in the expansion vector.</xs:documentation>
 					<xs:appinfo>
 						<coordinate1>1...N</coordinate1>
 						<units>m^-3</units>
@@ -7280,7 +7280,7 @@
 			</xs:element>
 			<xs:element name="expansion" type="distributions_d_ggd_expansion" maxOccurs="unbounded">
 				<xs:annotation>
-					<xs:documentation>Distribution function expanded into a vector of successive approximations. The first element in the vector (expansion(1)) is the zeroth order distribution function, while the K:th element in the vector (expansion(K)) is the K:th correction, such that the total distribution function is a sum over all elements in the expansion vector.</xs:documentation>
+					<xs:documentation>Distribution function expanded into a vector of successive approximations. The first element in the vector is the zeroth order distribution function, while the (K+1)-th element in the vector is the K-th order correction, such that the total distribution function is a sum over all elements in the expansion vector.</xs:documentation>
 					<xs:appinfo>
 						<coordinate1>1...N</coordinate1>
 						<units>(m.s^-1)^-3.m^-3</units>
@@ -7289,7 +7289,7 @@
 			</xs:element>
 			<xs:element name="expansion_fd3v" type="distributions_d_ggd_expansion" maxOccurs="unbounded">
 				<xs:annotation>
-					<xs:documentation>Distribution function multiplied by the volume of the local velocity cell d3v, expanded into a vector of successive approximations. The first element in the vector (expansion(1)) is the zeroth order distribution function, while the K:th element in the vector (expansion(K)) is the K:th correction, such that the total distribution function is a sum over all elements in the expansion vector.</xs:documentation>
+					<xs:documentation>Distribution function multiplied by the volume of the local velocity cell d3v, expanded into a vector of successive approximations. The first element in the vector is the zeroth order distribution function, while the (K+1)-th element in the vector is the K-th order correction, such that the total distribution function is a sum over all elements in the expansion vector.</xs:documentation>
 					<xs:appinfo>
 						<coordinate1>1...N</coordinate1>
 						<units>m^-3</units>
