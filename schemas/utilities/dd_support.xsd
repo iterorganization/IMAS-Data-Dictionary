@@ -1169,9 +1169,10 @@
 			</xs:element>
 			<xs:element name="name">
 				<xs:annotation>
-					<xs:documentation>String identifying ion (e.g. H+, D+, T+, He+2, C+, ...)</xs:documentation>
+					<xs:documentation>String identifying ion</xs:documentation>
 					<xs:appinfo>
 						<type>constant</type>
+						<url>../../species.html</url>						
 						<change_nbc_version>3.42.0</change_nbc_version>
 						<change_nbc_description>leaf_renamed</change_nbc_description>
 						<change_nbc_previous_name>label</change_nbc_previous_name>
@@ -1299,9 +1300,10 @@
 			</xs:element>
 			<xs:element name="name">
 				<xs:annotation>
-					<xs:documentation>String identifying ion (e.g. H+, D+, T+, He+2, C+, ...)</xs:documentation>
+					<xs:documentation>String identifying ion</xs:documentation>
 					<xs:appinfo>
 						<type>dynamic</type>
+						<url>../../species.html</url>
 						<change_nbc_version>3.42.0</change_nbc_version>
 						<change_nbc_description>leaf_renamed</change_nbc_description>
 						<change_nbc_previous_name>label</change_nbc_previous_name>
@@ -1366,9 +1368,10 @@
 			</xs:element>
 			<xs:element name="name">
 				<xs:annotation>
-					<xs:documentation>String identifying the species (e.g. H, D, T, ...)</xs:documentation>
+					<xs:documentation>String identifying the species</xs:documentation>
 					<xs:appinfo>
 						<type>constant</type>
+						<url>../../species.html</url>
 						<change_nbc_version>3.42.0</change_nbc_version>
 						<change_nbc_description>leaf_renamed</change_nbc_description>
 						<change_nbc_previous_name>label</change_nbc_previous_name>
@@ -3598,9 +3601,10 @@
 			</xs:element>
 			<xs:element name="name">
 				<xs:annotation>
-					<xs:documentation>String identifying ion (e.g. H, D, T, He, C, D2, ...)</xs:documentation>
+					<xs:documentation>String identifying ion</xs:documentation>
 					<xs:appinfo>
 						<type>dynamic</type>
+						<url>../../species.html</url>
 						<change_nbc_version>3.42.0</change_nbc_version>
 						<change_nbc_description>leaf_renamed</change_nbc_description>
 						<change_nbc_previous_name>label</change_nbc_previous_name>
@@ -4019,9 +4023,10 @@
 			</xs:element>
 			<xs:element name="name">
 				<xs:annotation>
-					<xs:documentation>String identifying the species (e.g. H, D, T, He, C, D2, DT, CD4, ...)</xs:documentation>
+					<xs:documentation>String identifying the species</xs:documentation>
 					<xs:appinfo>
 						<type>dynamic</type>
+						<url>../../species.html</url>
 						<change_nbc_version>3.42.0</change_nbc_version>
 						<change_nbc_description>leaf_renamed</change_nbc_description>
 						<change_nbc_previous_name>label</change_nbc_previous_name>
@@ -7427,9 +7432,10 @@
 			</xs:element>
 			<xs:element name="name">
 				<xs:annotation>
-					<xs:documentation>String identifying ion (e.g. H+, D+, T+, He+2, C+, ...)</xs:documentation>
+					<xs:documentation>String identifying ion</xs:documentation>
 					<xs:appinfo>
 						<type>dynamic</type>
+						<url>../../species.html</url>
 						<change_nbc_version>3.42.0</change_nbc_version>
 						<change_nbc_description>leaf_renamed</change_nbc_description>
 						<change_nbc_previous_name>label</change_nbc_previous_name>
@@ -7498,9 +7504,10 @@
 		<xs:sequence>
 			<xs:element name="name">
 				<xs:annotation>
-					<xs:documentation>String identifying ion (e.g. H+, D+, T+, He+2, C+, ...)</xs:documentation>
+					<xs:documentation>String identifying ion</xs:documentation>
 					<xs:appinfo>
 						<type>dynamic</type>
+						<url>../../species.html</url>
 						<change_nbc_version>3.42.0</change_nbc_version>
 						<change_nbc_description>leaf_renamed</change_nbc_description>
 						<change_nbc_previous_name>label</change_nbc_previous_name>
@@ -7717,9 +7724,10 @@
 			</xs:element>
 			<xs:element name="name">
 				<xs:annotation>
-					<xs:documentation>String identifying ion (e.g. H, D, T, He, C, D2, ...)</xs:documentation>
+					<xs:documentation>String identifying ion</xs:documentation>
 					<xs:appinfo>
 						<type>dynamic</type>
+						<url>../../species.html</url>
 						<change_nbc_version>3.42.0</change_nbc_version>
 						<change_nbc_description>leaf_renamed</change_nbc_description>
 						<change_nbc_previous_name>label</change_nbc_previous_name>
@@ -8714,9 +8722,10 @@
 			</xs:element>
 			<xs:element name="name">
 				<xs:annotation>
-					<xs:documentation>String identifying ion (e.g. H, D, T, He, C, D2, ...)</xs:documentation>
+					<xs:documentation>String identifying ion</xs:documentation>
 					<xs:appinfo>
 						<type>dynamic</type>
+						<url>../../species.html</url>
 						<change_nbc_version>4.1.0</change_nbc_version>
 						<change_nbc_description>leaf_renamed</change_nbc_description>
 						<change_nbc_previous_name>label</change_nbc_previous_name>
@@ -8803,9 +8812,10 @@
 			</xs:element>
 			<xs:element name="name">
 				<xs:annotation>
-					<xs:documentation>String identifying ion (e.g. H, D, T, He, C, D2, ...)</xs:documentation>
+					<xs:documentation>String identifying ion</xs:documentation>
 					<xs:appinfo>
 						<type>dynamic</type>
+						<url>../../species.html</url>
 						<change_nbc_version>4.1.0</change_nbc_version>
 						<change_nbc_description>leaf_renamed</change_nbc_description>
 						<change_nbc_previous_name>label</change_nbc_previous_name>
@@ -10003,9 +10013,10 @@
 			</xs:element>
 			<xs:element name="name">
 				<xs:annotation>
-					<xs:documentation>String identifying ion (e.g. H, D, T, He, C, D2, ...)</xs:documentation>
+					<xs:documentation>String identifying ion</xs:documentation>
 					<xs:appinfo>
 						<type>dynamic</type>
+						<url>../../species.html</url>
 						<change_nbc_version>4.1.0</change_nbc_version>
 						<change_nbc_description>leaf_renamed</change_nbc_description>
 						<change_nbc_previous_name>label</change_nbc_previous_name>
@@ -10424,9 +10435,10 @@
 			</xs:element>
 			<xs:element name="name">
 				<xs:annotation>
-					<xs:documentation>String identifying the species (e.g. H, D, T, He, C, D2, DT, CD4, ...)</xs:documentation>
+					<xs:documentation>String identifying the species</xs:documentation>
 					<xs:appinfo>
 						<type>dynamic</type>
+						<url>../../species.html</url>
 						<change_nbc_version>4.1.0</change_nbc_version>
 						<change_nbc_description>leaf_renamed</change_nbc_description>
 						<change_nbc_previous_name>label</change_nbc_previous_name>
@@ -11427,9 +11439,10 @@
 			</xs:element>
 			<xs:element name="name">
 				<xs:annotation>
-					<xs:documentation>String identifying ion (e.g. H, D, T, He, C, D2, ...)</xs:documentation>
+					<xs:documentation>String identifying ion</xs:documentation>
 					<xs:appinfo>
 						<type>dynamic</type>
+						<url>../../species.html</url>
 						<change_nbc_version>4.1.0</change_nbc_version>
 						<change_nbc_description>leaf_renamed</change_nbc_description>
 						<change_nbc_previous_name>label</change_nbc_previous_name>
@@ -12162,9 +12175,10 @@
 			</xs:element>
 			<xs:element name="name">
 				<xs:annotation>
-					<xs:documentation>String identifying the species (e.g. H, D, T, He, C, D2, DT, CD4, ...)</xs:documentation>
+					<xs:documentation>String identifying the species</xs:documentation>
 					<xs:appinfo>
 						<type>dynamic</type>
+						<url>../../species.html</url>
 						<change_nbc_version>4.1.0</change_nbc_version>
 						<change_nbc_description>leaf_renamed</change_nbc_description>
 						<change_nbc_previous_name>label</change_nbc_previous_name>
@@ -12308,9 +12322,10 @@
 			</xs:element>
 			<xs:element name="name">
 				<xs:annotation>
-					<xs:documentation>String identifying the species (e.g. H+, D+, T+, He+2, C+, D2, DT, CD4, ...)</xs:documentation>
+					<xs:documentation>String identifying the species</xs:documentation>
 					<xs:appinfo>
 						<type>dynamic</type>
+						<url>../../species.html</url>
 						<change_nbc_version>4.1.0</change_nbc_version>
 						<change_nbc_description>leaf_renamed</change_nbc_description>
 						<change_nbc_previous_name>label</change_nbc_previous_name>
@@ -12463,9 +12478,10 @@
 			</xs:element>
 			<xs:element name="name">
 				<xs:annotation>
-					<xs:documentation>String identifying the species (e.g. H+, D+, T+, He+2, C+, D2, DT, CD4, ...)</xs:documentation>
+					<xs:documentation>String identifying the species</xs:documentation>
 					<xs:appinfo>
 						<type>dynamic</type>
+						<url>../../species.html</url>
 						<change_nbc_version>4.1.0</change_nbc_version>
 						<change_nbc_description>leaf_renamed</change_nbc_description>
 						<change_nbc_previous_name>label</change_nbc_previous_name>
@@ -15034,7 +15050,7 @@
 				<xs:annotation>
 					<xs:documentation>Coordinates of the first focus point, in the case of an ellipse or paraboloid or hyperboloid (geometry_type = 6-8)</xs:documentation>
 					<xs:appinfo>
-					<introduced_with_version>4.2.0</introduced_with_version>
+						<introduced_with_version>4.2.0</introduced_with_version>
 					</xs:appinfo>
 				</xs:annotation>
 			</xs:element>
@@ -15042,9 +15058,9 @@
 				<xs:annotation>
 					<xs:documentation>Coordinates of the second focus point, in the case of an ellipse or hyperboloid (geometry_type = 6-7)</xs:documentation>
 					<xs:appinfo>
-					<introduced_with_version>4.2.0</introduced_with_version>
+						<introduced_with_version>4.2.0</introduced_with_version>
 					</xs:appinfo>
-					</xs:annotation>
+				</xs:annotation>
 			</xs:element>
 		</xs:sequence>
 	</xs:complexType>
