@@ -186,9 +186,10 @@
 			</xs:element>
 			<xs:element name="name">
 				<xs:annotation>
-					<xs:documentation>String identifying the species (e.g. H, D, T, He, C, D2, DT, CD4, ...)</xs:documentation>
+					<xs:documentation>String identifying the species</xs:documentation>
 					<xs:appinfo>
 						<type>constant</type>
+						<url>../../species.html</url>
 					</xs:appinfo>
 				</xs:annotation>
 				<xs:complexType>
@@ -247,8 +248,9 @@
 			</xs:element>
 			<xs:element name="name">
 				<xs:annotation>
-					<xs:documentation>String identifying the species (e.g. H+, D+, T+, He+2, C+, D2, DT, CD4, ...)</xs:documentation>
+					<xs:documentation>String identifying the species</xs:documentation>
 					<xs:appinfo>
+						<url>../../species.html</url>
 						<type>constant</type>
 					</xs:appinfo>
 				</xs:annotation>

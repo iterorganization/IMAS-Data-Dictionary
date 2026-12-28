@@ -259,9 +259,10 @@
 			</xs:element>
 			<xs:element name="name">
 				<xs:annotation>
-					<xs:documentation>String identifying the fast ion (e.g. H+, D+, T+, He+2, C+6, ...)</xs:documentation>
+					<xs:documentation>String identifying the fast ion</xs:documentation>
 					<xs:appinfo>
 						<type>constant</type>
+						<url>../../species.html</url>
 						<change_nbc_version>3.42.0</change_nbc_version>
 						<change_nbc_description>leaf_renamed</change_nbc_description>
 						<change_nbc_previous_name>label</change_nbc_previous_name>
@@ -344,9 +345,10 @@
 			</xs:element>
 			<xs:element name="name">
 				<xs:annotation>
-					<xs:documentation>String identifying the ion (e.g. H+, D+, T+, He+2, C+6, ...)</xs:documentation>
+					<xs:documentation>String identifying the ion</xs:documentation>
 					<xs:appinfo>
 						<type>constant</type>
+						<url>../../species.html</url>
 						<change_nbc_version>3.42.0</change_nbc_version>
 						<change_nbc_description>leaf_renamed</change_nbc_description>
 						<change_nbc_previous_name>label</change_nbc_previous_name>
